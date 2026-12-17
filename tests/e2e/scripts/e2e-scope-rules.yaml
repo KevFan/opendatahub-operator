@@ -191,3 +191,4 @@ services:
     # the directory-name capture ("setup") would never match this entry,
     # silently defeating the covered=false exclusion.
     aliases: [setup]
+# workflow test 5 - trigger e2e test image build
